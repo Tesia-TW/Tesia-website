@@ -38,8 +38,8 @@ window.STAFF = {
   },
   "lilykan": {
     name: "甘佩蓉", en: "Lily Kan",
-    title: "臨床應用組 專員", titleEn: "",
-    phone: "+886 984 320 395", email: "",
+    title: "臨床應用組 專員", titleEn: "Specialist, Clinical Applications Group",
+    phone: "+886 984 320 395", email: "service@tesia.com.tw",
     line: "https://line.me/ti/p/YCT2FQZqg9",
     whatsapp: "+886 984 320 395",
     wechatId: "",
