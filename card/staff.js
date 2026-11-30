@@ -35,5 +35,14 @@ window.STAFF = {
     whatsapp: "+886 975 350 269",
     wechatId: "vincent1122000",
     wechatLink: "https://u.wechat.com/kHEjacwjB7qHVHgNoZ3587w?s=2"
+  },
+  "lilykan": {
+    name: "甘佩蓉", en: "Lily Kan",
+    title: "臨床應用組 專員", titleEn: "",
+    phone: "+886 984 320 395", email: "",
+    line: "https://line.me/ti/p/YCT2FQZqg9",
+    whatsapp: "+886 984 320 395",
+    wechatId: "",
+    wechatLink: "https://u.wechat.com/kPxuY-Fc30D621r0C3r1kLs?s=2"
   }
 };
