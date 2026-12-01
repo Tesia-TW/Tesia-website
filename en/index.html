@@ -1365,6 +1365,12 @@ nav.top ul{gap:26px}nav.top ul>li>a{letter-spacing:.04em;white-space:nowrap}@med
 .ar-sctb th{white-space:nowrap}
 .ar-sctb td:first-child em.rd{display:none;font-style:normal;font-size:12.5px;color:var(--teal)}
 @media (max-width:600px){.ar-sctb th:last-child,.ar-sctb td:last-child{display:none}.ar-sctb td:first-child em.rd{display:block}}
+
+/* site-protect: print + screenshot deterrent */
+img{-webkit-user-drag:none;user-drag:none}
+@media print{body>*{display:none!important}body::after{content:"Printing of this website is not available.";display:block;padding:40px;font-size:18px}}
+#sp-veil{position:fixed;inset:0;z-index:9999;background:#F7F6F4;display:none;align-items:center;justify-content:center;font-size:15px;color:#3A4241;cursor:pointer;text-align:center;padding:24px}
+#sp-veil.on{display:flex}
 </style>
 
 <nav class="top" id="nav">
@@ -2204,4 +2210,12 @@ addEventListener('resize',()=>{size();if(reduce)draw(3*PH)});
 new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&cv.clientWidth){size();start()}else{run=false}}),{threshold:.2}).observe(cv);
 })();
 </script>
-<script>document.addEventListener('click',e=>{const a=e.target.closest('.rjump a');if(!a)return;if(location.hash===a.getAttribute('href')){e.preventDefault();const el=document.getElementById(a.getAttribute('href').split('/').pop());el&&el.scrollIntoView({behavior:'smooth',block:'start'})}});</script>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('.rjump a');if(!a)return;if(location.hash===a.getAttribute('href')){e.preventDefault();const el=document.getElementById(a.getAttribute('href').split('/').pop());el&&el.scrollIntoView({behavior:'smooth',block:'start'})}});</script><div id="sp-veil" role="button" tabindex="0">Content hidden. Click anywhere to continue.</div><script>/* site-protect */(()=>{const v=document.getElementById('sp-veil');const hide=()=>{v.classList.add('on')};v.addEventListener('click',()=>v.classList.remove('on'));
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault()});
+document.addEventListener('keydown',e=>{const k=(e.key||'').toLowerCase(),m=e.ctrlKey||e.metaKey;
+ if(m&&(k==='p'||k==='s'||k==='u')){e.preventDefault();e.stopPropagation()}
+ if(e.metaKey&&e.shiftKey&&['3','4','5','s'].includes(k))hide();
+ if(k==='printscreen'){hide();try{navigator.clipboard&&navigator.clipboard.writeText('').catch(()=>{})}catch(_){}}},true);
+document.addEventListener('keyup',e=>{if((e.key||'').toLowerCase()==='printscreen'){hide();try{navigator.clipboard&&navigator.clipboard.writeText('').catch(()=>{})}catch(_){}}});
+window.addEventListener('beforeprint',hide);})();</script>
