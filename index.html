@@ -1298,6 +1298,15 @@ footer .fbase{border-top-color:var(--line)}
 /* research sub-pages: full-width headings 2026-12-08 */
 [data-page="research"] .sec-head{grid-template-columns:1fr}
 [data-page="research"] .cd-split .sec-head{margin-bottom:24px}
+/* adsc COA table 2026-12-08 */
+.coa-t{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:14px}
+.coa-t th{text-align:left;font-weight:500;color:var(--muted);font-size:12.5px;letter-spacing:.04em;padding:0 12px 10px 0;border-bottom:1px solid var(--ink)}
+.coa-t td{padding:12px 12px 12px 0;border-bottom:1px solid #E4E1D8;vertical-align:top;line-height:1.5}
+.coa-t td:nth-child(2){color:var(--teal);font-weight:600;white-space:nowrap}
+.coa-t td:nth-child(3),.coa-t td:nth-child(4){color:var(--muted)}
+@media (max-width:760px){.coa-t th:nth-child(4),.coa-t td:nth-child(4){display:none}.coa-t{font-size:13px}}
+.coa-h{font-size:clamp(20px,1.9vw,26px);font-weight:400;margin:56px 0 8px}
+
 .svc .sd,.svc li{letter-spacing:.02em}
 @media (max-width:900px){.steps8 li::after{display:none!important}}
 
@@ -1759,7 +1768,7 @@ nav.top ul.sub li.nsub2 a:hover{color:var(--ink)}
   <div class="wrap"><div class="sec-head"><div><h2 class="rv">從脂肪組織，到脂肪幹細胞。</h2></div></div><ol class="vx-flow n4 rv"><li><b>取得組織</b><p>由合格醫療機構取得少量脂肪組織。</p></li><li><b>分離</b><p>以酵素分解組織並離心，取得基質血管成分。</p></li><li><b>培養擴增</b><p>貼附培養，篩選並擴增脂肪幹細胞。</p></li><li><b>品質檢驗</b><p>確認細胞特性與安全性。</p></li></ol><p class="vx-note">脂肪組織的取得由醫療機構執行；細胞的分離、培養與檢驗在實驗室完成。</p></div>
 </section>
 <section class="cd-sec" id="adsc-tech" data-page="research" data-sub="adsc">
-  <div class="wrap"><div class="sec-head"><div><h2 class="rv">我們的脂肪幹細胞技術。</h2><p class="vs-lead">仲璟在 GMP 條件下進行脂肪幹細胞的分離、無菌培養與品質檢驗。</p></div></div><ul class="vs-facts rv"><li><span>細胞分離</span><b>自脂肪組織分離基質血管成分</b></li><li><span>無菌培養</span><b>GMP 條件下擴增</b></li><li><span>身分鑑定</span><b>表面標記流式細胞分析</b></li><li><span>安全檢驗</span><b>無菌、黴漿菌、內毒素檢測</b></li></ul><p class="vx-refs-h">參考文獻</p><ol class="vx-refs-list"><li>Zuk PA, et al. Multilineage cells from human adipose tissue: implications for cell-based therapies. Tissue Eng. 2001;7(2):211–228.</li><li>Bourin P, et al. Stromal cells from the adipose tissue-derived stromal vascular fraction and culture expanded adipose tissue-derived stromal/stem cells. Cytotherapy. 2013;15(6):641–648.</li></ol><p class="vx-note">本頁為細胞的科學原理與技術說明，並非疾病診斷或治療建議。</p><div class="r-cta rv"><h2>想了解合作方式？</h2><div class="ab-cta"><a class="btn" href="#/contact">聯絡我們</a><a class="btn line" href="#/research/ucmsc">臍帶間質幹細胞</a></div></div></div>
+  <div class="wrap"><div class="sec-head"><div><h2 class="rv">我們的脂肪幹細胞技術。</h2><p class="vs-lead">仲璟在 GMP 條件下進行脂肪幹細胞的分離、無菌培養與品質檢驗。</p></div></div><ul class="vs-facts rv"><li><span>細胞分離</span><b>自脂肪組織分離基質血管成分</b></li><li><span>無菌培養</span><b>GMP 條件下擴增</b></li><li><span>身分鑑定</span><b>表面標記免疫螢光染色</b></li><li><span>多向分化</span><b>硬骨、脂肪、軟骨分化試驗</b></li><li><span>安全檢驗</span><b>無菌、黴漿菌、內毒素檢測</b></li></ul><h3 class="coa-h rv">每一批出貨前的品質檢驗。</h3><p class="vs-lead">以單批自體脂肪幹細胞為例，各項檢驗結果皆符合放行規格。</p><table class="coa-t rv"><thead><tr><th>檢驗項目</th><th>結果</th><th>規格</th><th>方法</th></tr></thead><tbody><tr><td>無菌試驗（需氧／厭氧）</td><td>未檢出</td><td>不得生長</td><td>需氧／厭氧血液培養</td></tr><tr><td>黴漿菌</td><td>未檢出</td><td>不得檢出</td><td>即時定量 PCR</td></tr><tr><td>內毒素</td><td>符合</td><td>&lt;1 EU/mL</td><td>比濁法</td></tr><tr><td>CD73</td><td>97.30%</td><td>≥95%</td><td>免疫螢光染色</td></tr><tr><td>CD90</td><td>99.97%</td><td>≥95%</td><td>免疫螢光染色</td></tr><tr><td>CD105</td><td>99.94%</td><td>≥95%</td><td>免疫螢光染色</td></tr><tr><td>CD45、CD34、CD11b、CD19、HLA-DR</td><td>1.84%</td><td>≤2%</td><td>免疫螢光染色</td></tr><tr><td>硬骨分化</td><td>通過</td><td>多層鈣化結節、可染色</td><td>茜素紅 S 染色</td></tr><tr><td>脂肪分化</td><td>通過</td><td>脂滴形成、可染色</td><td>油紅 O 染色</td></tr><tr><td>軟骨分化</td><td>通過</td><td>軟骨細胞球、可染色</td><td>阿爾辛藍染色</td></tr><tr><td>細胞存活率</td><td>92.6%</td><td>≥70%</td><td>螢光細胞計數</td></tr><tr><td>染色體核型</td><td>正常</td><td>正常</td><td>G 顯帶分析</td></tr></tbody></table><p class="vx-note">單批細胞數量約 5.92×10⁸ 個。表面標記與分化試驗依國際細胞治療學會（ISCT）間質幹細胞最低標準判定。</p><p class="vx-refs-h">參考文獻</p><ol class="vx-refs-list"><li>Zuk PA, et al. Multilineage cells from human adipose tissue: implications for cell-based therapies. Tissue Eng. 2001;7(2):211–228.</li><li>Bourin P, et al. Stromal cells from the adipose tissue-derived stromal vascular fraction and culture expanded adipose tissue-derived stromal/stem cells. Cytotherapy. 2013;15(6):641–648.</li></ol><p class="vx-note">本頁為細胞的科學原理與技術說明，並非疾病診斷或治療建議。</p><div class="r-cta rv"><h2>想了解合作方式？</h2><div class="ab-cta"><a class="btn" href="#/contact">聯絡我們</a><a class="btn line" href="#/research/ucmsc">臍帶間質幹細胞</a></div></div></div>
 </section>
 <section class="cd-sec cd-intro" id="ucexo" data-page="research" data-sub="ucexo">
   <div class="wrap cd-split">
