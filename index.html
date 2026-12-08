@@ -1340,7 +1340,7 @@ footer .fbase{border-top-color:var(--line)}
 .rlinks a:hover i{transform:translateX(4px)}
 
 /* science insights: explainers + digests 2026-12-08 */
-.ar-h{font-size:clamp(22px,2vw,28px);font-weight:400;margin:0 0 6px}.ar-h~.ar-h{margin-top:64px}.ar-hs{margin:0 0 20px;color:var(--muted);font-size:14px}.ar-prin{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}@media (max-width:760px){.ar-prin{grid-template-columns:1fr}}
+.ar-h{font-size:clamp(22px,2vw,28px);font-weight:400;margin:0 0 6px}.ar-h~.ar-h{margin-top:64px}.ar-hs{margin:0 0 20px;color:var(--muted);font-size:14px}.ar-idx .ar-card+.ar-card{border-top:0!important}.ar-prin{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}@media (max-width:760px){.ar-prin{grid-template-columns:1fr}}
 /* adsc COA table 2026-12-08 */
 .coa-t{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:14px}
 .coa-t th{text-align:left;font-weight:500;color:var(--muted);font-size:12.5px;letter-spacing:.04em;padding:0 12px 10px 0;border-bottom:1px solid var(--ink)}
@@ -1979,9 +1979,11 @@ nav.top ul.sub li.nsub2 a:hover{color:var(--ink)}
 
 
 
-<div class="phero" data-page="articles"><div class="wrap"><p class="crumb"><a href="#/">首頁</a><span>/</span>科學新知</p><h1>科學新知</h1><p class="intro">我們整理的細胞科學原理，以及依疾病分類的國際臨床研究中文導讀。</p></div></div>
+<div class="phero" data-page="articles"><div class="wrap"><p class="crumb"><a href="#/">首頁</a><span>/</span>科學新知</p><h1>科學新知</h1><p class="intro">細胞相關的科學原理圖解與國際臨床研究中文導讀，依主題分類。</p></div></div>
 <section class="ar-idx" id="articles" data-page="articles" data-sub="index">
-  <div class="wrap"><h2 class="ar-h">科學原理</h2><p class="ar-hs">仲璟整理的圖解說明。</p><div class="ar-prin"><a class="ar-card ar-x rv" href="#/skin/within"><h2>肌膚科學</h2><p>肌膚的老化從真皮層開始：膠原蛋白、彈性蛋白與纖維母細胞如何隨年齡改變。</p><span class="meta"><b>科學原理</b></span><span class="go">閱讀 →</span></a><a class="ar-card ar-x rv" href="#/vascular"><h2>血管科學</h2><p>血管內皮的健康與修復，以及體內一群專門修補血管的細胞。</p><span class="meta"><b>科學原理</b></span><span class="go">閱讀 →</span></a></div><h2 class="ar-h">文獻導讀</h2><p class="ar-hs">依疾病分類的國際臨床研究重點。</p><div class="ar-cats" role="group" aria-label="全部"><button type="button" data-cat="all" aria-pressed="true">全部<small>1</small></button><button type="button" data-cat="stroke" aria-pressed="false">腦血管疾病<small>1</small></button></div>
+  <div class="wrap"><div class="ar-cats" role="group" aria-label="分類"><button type="button" data-cat="all" aria-pressed="true">全部<small>3</small></button><button type="button" data-cat="skin" aria-pressed="false">肌膚<small>1</small></button><button type="button" data-cat="vascular" aria-pressed="false">血管<small>1</small></button><button type="button" data-cat="stroke" aria-pressed="false">腦血管疾病<small>1</small></button></div>
+    <a class="ar-card rv" data-cat="skin" href="#/skin/within"><h2>肌膚科學</h2><p>肌膚的老化從真皮層開始：膠原蛋白、彈性蛋白與纖維母細胞如何隨年齡改變。</p><span class="meta"><b>科學原理</b></span><span class="go">閱讀 →</span></a>
+    <a class="ar-card rv" data-cat="vascular" href="#/vascular"><h2>血管科學</h2><p>血管內皮的健康與修復，以及體內一群專門修補血管的細胞。</p><span class="meta"><b>科學原理</b></span><span class="go">閱讀 →</span></a>
     <a class="ar-card rv" href="#/articles/epc-stroke" data-cat="stroke">
       <h2>自體幹細胞移植用於急性缺血性腦中風：4 年追蹤研究</h2><p>第 I/IIa 期隨機對照試驗，追蹤 18 位急性腦中風患者長達 4 年，評估自體幹細胞靜脈輸注的安全性與可行性。</p>
       <span class="meta"><b>臨床研究導讀</b> · Fang J, Guo Y, Tan S, et al. STEM CELLS Translational Medicine. 2019;8:14–21.</span><span class="go">閱讀導讀 →</span>
@@ -2467,4 +2469,4 @@ document.addEventListener('keydown',e=>{const k=(e.key||'').toLowerCase(),m=e.ct
  if(e.metaKey&&e.shiftKey&&['3','4','5','s'].includes(k))hide();
  if(k==='printscreen'){hide();try{navigator.clipboard&&navigator.clipboard.writeText('').catch(()=>{})}catch(_){}}},true);
 document.addEventListener('keyup',e=>{if((e.key||'').toLowerCase()==='printscreen'){hide();try{navigator.clipboard&&navigator.clipboard.writeText('').catch(()=>{})}catch(_){}}});
-window.addEventListener('beforeprint',hide);})();</script><script>/* clinical: filter by condition */(()=>{const w=document.querySelector('.ar-cats');if(!w)return;w.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;w.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const c=b.dataset.cat;document.querySelectorAll('.ar-idx .ar-card:not(.ar-x)').forEach(a=>a.hidden=c!=='all'&&a.dataset.cat!==c)})})();</script>
+window.addEventListener('beforeprint',hide);})();</script><script>/* clinical: filter by condition */(()=>{const w=document.querySelector('.ar-cats');if(!w)return;w.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;w.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const c=b.dataset.cat;document.querySelectorAll('.ar-idx .ar-card').forEach(a=>a.hidden=c!=='all'&&a.dataset.cat!==c)})})();</script>

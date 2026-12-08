@@ -1344,7 +1344,7 @@ nav.top ul{gap:26px}nav.top ul>li>a{letter-spacing:.04em;white-space:nowrap}@med
 .rlinks a:hover i{transform:translateX(4px)}
 
 /* science insights: explainers + digests 2026-12-08 */
-.ar-h{font-size:clamp(22px,2vw,28px);font-weight:400;margin:0 0 6px}.ar-h~.ar-h{margin-top:64px}.ar-hs{margin:0 0 20px;color:var(--muted);font-size:14px}.ar-prin{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}@media (max-width:760px){.ar-prin{grid-template-columns:1fr}}
+.ar-h{font-size:clamp(22px,2vw,28px);font-weight:400;margin:0 0 6px}.ar-h~.ar-h{margin-top:64px}.ar-hs{margin:0 0 20px;color:var(--muted);font-size:14px}.ar-idx .ar-card+.ar-card{border-top:0!important}.ar-prin{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}@media (max-width:760px){.ar-prin{grid-template-columns:1fr}}
 /* adsc COA table 2026-12-08 */
 .coa-t{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:14px}
 .coa-t th{text-align:left;font-weight:500;color:var(--muted);font-size:12.5px;letter-spacing:.04em;padding:0 12px 10px 0;border-bottom:1px solid var(--ink)}
@@ -1983,9 +1983,11 @@ nav.top ul.sub li.nsub2 a:hover{color:var(--ink)}
 
 
 
-<div class="phero" data-page="articles"><div class="wrap"><p class="crumb"><a href="#/">Home</a><span>/</span>Science Insights</p><h1>Science Insights</h1><p class="intro">International clinical research on cells, grouped by condition, with plain-language summaries.</p></div></div>
+<div class="phero" data-page="articles"><div class="wrap"><p class="crumb"><a href="#/">Home</a><span>/</span>Science Insights</p><h1>Science Insights</h1><p class="intro">Illustrated science explainers and plain-language digests of international clinical research on cells, grouped by topic.</p></div></div>
 <section class="ar-idx" id="articles" data-page="articles" data-sub="index">
-  <div class="wrap"><h2 class="ar-h">Science explained</h2><p class="ar-hs">Illustrated explainers by Tesia.</p><div class="ar-prin"><a class="ar-card ar-x rv" href="#/skin/within"><h2>Skin science</h2><p>Skin ageing starts in the dermis: how collagen, elastin and fibroblasts change with age.</p><span class="meta"><b>Explainer</b></span><span class="go">Read →</span></a><a class="ar-card ar-x rv" href="#/vascular"><h2>Vascular science</h2><p>Health and repair of the vessel lining, and the cells that mend it.</p><span class="meta"><b>Explainer</b></span><span class="go">Read →</span></a></div><h2 class="ar-h">Research digests</h2><p class="ar-hs">International clinical studies, sorted by condition.</p><div class="ar-cats" role="group" aria-label="All"><button type="button" data-cat="all" aria-pressed="true">All<small>1</small></button><button type="button" data-cat="stroke" aria-pressed="false">Cerebrovascular disease<small>1</small></button></div>
+  <div class="wrap"><div class="ar-cats" role="group" aria-label="Topics"><button type="button" data-cat="all" aria-pressed="true">All<small>3</small></button><button type="button" data-cat="skin" aria-pressed="false">Skin<small>1</small></button><button type="button" data-cat="vascular" aria-pressed="false">Vascular<small>1</small></button><button type="button" data-cat="stroke" aria-pressed="false">Cerebrovascular disease<small>1</small></button></div>
+    <a class="ar-card rv" data-cat="skin" href="#/skin/within"><h2>Skin science</h2><p>Skin ageing starts in the dermis: how collagen, elastin and fibroblasts change with age.</p><span class="meta"><b>Explainer</b></span><span class="go">Read →</span></a>
+    <a class="ar-card rv" data-cat="vascular" href="#/vascular"><h2>Vascular science</h2><p>Health and repair of the vessel lining, and the cells that mend it.</p><span class="meta"><b>Explainer</b></span><span class="go">Read →</span></a>
     <a class="ar-card rv" href="#/articles/epc-stroke" data-cat="stroke">
       <h2>Autologous stem cell transplantation for acute ischemic stroke: a 4-year follow-up study</h2><p>A phase I/IIa randomized controlled trial that followed 18 patients with acute stroke for up to 4 years, testing the safety and feasibility of intravenous autologous stem cells.</p>
       <span class="meta"><b>Clinical study summary</b> · Fang J, Guo Y, Tan S, et al. STEM CELLS Translational Medicine. 2019;8:14–21.</span><span class="go">Read the summary →</span>
@@ -2471,4 +2473,4 @@ document.addEventListener('keydown',e=>{const k=(e.key||'').toLowerCase(),m=e.ct
  if(e.metaKey&&e.shiftKey&&['3','4','5','s'].includes(k))hide();
  if(k==='printscreen'){hide();try{navigator.clipboard&&navigator.clipboard.writeText('').catch(()=>{})}catch(_){}}},true);
 document.addEventListener('keyup',e=>{if((e.key||'').toLowerCase()==='printscreen'){hide();try{navigator.clipboard&&navigator.clipboard.writeText('').catch(()=>{})}catch(_){}}});
-window.addEventListener('beforeprint',hide);})();</script><script>/* clinical: filter by condition */(()=>{const w=document.querySelector('.ar-cats');if(!w)return;w.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;w.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const c=b.dataset.cat;document.querySelectorAll('.ar-idx .ar-card:not(.ar-x)').forEach(a=>a.hidden=c!=='all'&&a.dataset.cat!==c)})})();</script>
+window.addEventListener('beforeprint',hide);})();</script><script>/* clinical: filter by condition */(()=>{const w=document.querySelector('.ar-cats');if(!w)return;w.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;w.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const c=b.dataset.cat;document.querySelectorAll('.ar-idx .ar-card').forEach(a=>a.hidden=c!=='all'&&a.dataset.cat!==c)})})();</script>
