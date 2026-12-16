@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>tesia · Contact</title>
-<meta name="description" content="仲璟生醫 tesia Cell Therapeutic Inc. · LINE / WhatsApp / WeChat">
+<meta name="description" content="仲景生醫 tesia Cell Therapeutic Inc. · LINE / WhatsApp / WeChat">
 <meta name="theme-color" content="#20454A">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Lora:ital,wght@1,700&display=swap" rel="stylesheet">
@@ -102,7 +102,7 @@ footer b{color:var(--ink);font-weight:500}
     <a id="vcfA" href="#" download="contact.vcf"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>存聯絡人</a>
   </div>
 </main>
-<footer><b>仲璟生醫股份有限公司</b><br>tesia Cell Therapeutic Inc.<br>台北市大同區塔城街66號7樓 · (02) 2883-6008</footer>
+<footer><b>仲景生醫股份有限公司</b><br>tesia Cell Therapeutic Inc.<br>台北市大同區塔城街66號7樓 · (02) 2883-6008</footer>
 </div>
 
 <div class="sheet" id="sheet">
@@ -2461,7 +2461,7 @@ $('qrSheet').onclick=e=>{if(e.target.id==='qrSheet')$('qrSheet').classList.remov
 $('sheet').onclick=e=>{if(e.target.id==='sheet')$('sheet').classList.remove('on')};
 if($('copyBtn')) $('copyBtn').onclick=async()=>{try{await navigator.clipboard.writeText(C.wechatId)}catch(e){const t=document.createElement('textarea');t.value=C.wechatId;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove()}
   $('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1600)};
-const vcf=["BEGIN:VCARD","VERSION:3.0","N:"+C.name+";;;;","FN:"+C.name+(C.en?" "+C.en:""),"ORG:仲璟生醫股份有限公司 tesia Cell Therapeutic Inc.","TITLE:"+[C.title,C.titleEn].filter(Boolean).join(" "),
+const vcf=["BEGIN:VCARD","VERSION:3.0","N:"+C.name+";;;;","FN:"+C.name+(C.en?" "+C.en:""),"ORG:仲景生醫股份有限公司 tesia Cell Therapeutic Inc.","TITLE:"+[C.title,C.titleEn].filter(Boolean).join(" "),
  C.phone?"TEL;TYPE=CELL:"+C.phone:"","TEL;TYPE=WORK:+886228836008",C.email?"EMAIL:"+C.email:"","URL:"+C.web,"ADR;TYPE=WORK:;;塔城街66號7樓;台北市大同區;;103;Taiwan","END:VCARD"].filter(Boolean).join("\r\n");
 $('vcfA').download=(u||'contact')+'.vcf'; $('vcfA').href="data:text/vcard;charset=utf-8,"+encodeURIComponent(vcf);
 </script>
